@@ -28,6 +28,48 @@
 
     if (!companyId || !companyName) {
         g_form.setValue('description', '');
+        g_scratchpad.companyValid = false;
+        return;
+    }
+
+    var ga = new GlideAjax('x_1881819_compan_0.CompanyInfoAjax');
+    ga.addParam('sysparm_name', 'getCompanyDetails');
+    ga.addParam('sysparm_cnpj', companyId);
+    ga.addParam('sysparm_company_name', companyName);
+
+    ga.getXMLAnswer(function(response) {
+        try {
+            var result = JSON.parse(response);
+
+            g_form.setValue('description', result.message || '');
+
+            if (result.success) {
+                g_scratchpad.companyValid = true;
+                g_form.hideFieldMsg('company_id', true);
+            } else {
+                g_scratchpad.companyValid = false;
+                g_form.showFieldMsg('company_id', result.message, 'error');
+            }
+
+        } catch (e) {
+            g_scratchpad.companyValid = false;
+            g_form.setValue('description', 'Erro ao interpretar retorno da consulta.');
+            g_form.showFieldMsg('company_id', 'Erro ao validar empresa.', 'error');
+        }
+    });
+}
+
+/*
+function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading) {
+        return;
+    }
+
+    var companyId = g_form.getValue('company_id');
+    var companyName = g_form.getValue('company_name');
+
+    if (!companyId || !companyName) {
+        g_form.setValue('description', '');
         return;
     }
 
@@ -39,14 +81,15 @@
     ga.getXMLAnswer(function(response) {
         g_form.setValue('description', response || '');
     });
-}]]></script>
+}
+*/]]></script>
         <sys_class_name>catalog_script_client</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-19 21:38:46</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f77c76c6c3614714fc09bd43e401317e</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_name>Fetch Company Info - Name</sys_name>
         <sys_overrides/>
         <sys_package display_value="Company Change Information" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
@@ -54,11 +97,11 @@
         <sys_scope display_value="Company Change Information">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
         <sys_update_name>catalog_script_client_f77c76c6c3614714fc09bd43e401317e</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-19 23:14:53</sys_updated_on>
+        <sys_updated_on>2026-06-20 00:56:24</sys_updated_on>
         <table/>
         <type>onChange</type>
         <ui_type>10</ui_type>
-        <va_supported>true</va_supported>
+        <va_supported>false</va_supported>
         <variable_set/>
         <view/>
     </catalog_script_client>
