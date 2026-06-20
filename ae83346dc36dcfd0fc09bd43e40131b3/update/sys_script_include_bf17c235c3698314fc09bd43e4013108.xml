@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_1881819_compan_0.CompanyInfoAjax</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>CompanyInfoAjax</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var CompanyInfoAjax = Class.create();
+CompanyInfoAjax.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    getCompanyDetails: function() {
+        var cnpj = (this.getParameter('sysparm_cnpj') || '').trim();
+        var companyName = (this.getParameter('sysparm_company_name') || '').trim();
+
+        if (!cnpj || !companyName) {
+            return JSON.stringify({
+                success: false,
+                message: 'Preencha CNPJ e Razão Social para consultar os dados da empresa.'
+            });
+        }
+
+        try {
+            var rm = new sn_ws.RESTMessageV2('Jucesp API endpoint', 'Default GET');
+            rm.setStringParameterNoEscape('cnpj', cnpj);
+            rm.setStringParameterNoEscape('company_name', companyName);
+
+            var response = rm.execute();
+            var httpStatus = response.getStatusCode();
+            var responseBody = response.getBody();
+
+            if (httpStatus != 200) {
+                return JSON.stringify({
+                    success: false,
+                    message: 'Erro na integração (Status: ' + httpStatus + ')'
+                });
+            }
+
+            var parsedData = JSON.parse(responseBody);
+
+            if (!parsedData.result || parsedData.result.length === 0) {
+                return JSON.stringify({
+                    success: false,
+                    message: 'Nenhum dado encontrado para o CNPJ e Razão Social informados.'
+                });
+            }
+
+            var company = parsedData.result[0];
+            var status = (company.u_status || '').trim();
+
+            if (status.toUpperCase() !== 'ATIVA') {
+                return JSON.stringify({
+                    success: false,
+                    message: 'A empresa informada não está ATIVA. Situação atual: ' + status,
+                    status: status
+                });
+            }
+
+            var formattedText =
+                'Dados da Empresa\n' +
+                'Razão Social: ' + (company.name || '') + '\n' +
+                'Nome Fantasia: ' + (company.u_fantasy_name || '') + '\n' +
+                'CNPJ: ' + (company.u_cnpj || '') + '\n' +
+                'Situação: ' + status + '\n' +
+                'Capital Social: R$ ' + (company.u_initial_capital || '') + '\n' +
+                'CNAE: ' + (company.u_cnae || '') + '\n' +
+                'Cidade: ' + (company.city || '') + '\n' +
+                'UF: ' + (company.state || '') + '\n' +
+                'Quantidade Sócios: ' + (company.u_partner_quantity || '') + '\n' +
+                'Responsável Atual: ' + (company.u_owner || '');
+
+            return JSON.stringify({
+                success: true,
+                message: formattedText,
+                status: status
+            });
+
+        } catch (ex) {
+            return JSON.stringify({
+                success: false,
+                message: 'Erro ao processar a requisição: ' + ex.message
+            });
+        }
+    },
+
+    type: 'CompanyInfoAjax'
+});
+
+
+
+/*var CompanyInfoAjax = Class.create();
+CompanyInfoAjax.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    getCompanyDetails: function() {
+        var cnpj = (this.getParameter('sysparm_cnpj') || '').trim();
+        var companyName = (this.getParameter('sysparm_company_name') || '').trim();
+
+        if (!cnpj || !companyName) {
+            return 'Preencha CNPJ e Razão Social para consultar os dados da empresa.';
+        }
+
+        try {
+            var rm = new sn_ws.RESTMessageV2('Jucesp API endpoint', 'Default GET');
+            rm.setStringParameterNoEscape('cnpj', cnpj);
+            rm.setStringParameterNoEscape('company_name', companyName);
+
+            var response = rm.execute();
+            var httpStatus = response.getStatusCode();
+            var responseBody = response.getBody();
+
+            if (httpStatus != 200) {
+                return 'Erro na integração (Status: ' + httpStatus + ')';
+            }
+
+            var parsedData = JSON.parse(responseBody);
+
+            if (!parsedData.result || parsedData.result.length === 0) {
+                return 'Nenhum dado encontrado para o CNPJ e Razão Social informados.';
+            }
+
+            var company = parsedData.result[0];
+
+            return 'Dados da Empresa\n' +
+                'Razão Social: ' + (company.name || '') + '\n' +
+                'Nome Fantasia: ' + (company.u_fantasy_name || '') + '\n' +
+                'CNPJ: ' + (company.u_cnpj || '') + '\n' +
+                'Situação: ' + (company.u_status || '') + '\n' +
+                'Capital Social: R$ ' + (company.u_initial_capital || '') + '\n' +
+                'CNAE: ' + (company.u_cnae || '') + '\n' +
+                'Cidade: ' + (company.city || '') + '\n' +
+                'UF: ' + (company.state || '') + '\n' +
+                'Quantidade Sócios: ' + (company.u_partner_quantity || '') + '\n' +
+                'Responsável Atual: ' + (company.u_owner || '');
+
+        } catch (ex) {
+            return 'Erro ao processar a requisição: ' + ex.message;
+        }
+    },
+
+    type: 'CompanyInfoAjax'
+});*/]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 23:13:23</sys_created_on>
+        <sys_id>bf17c235c3698314fc09bd43e4013108</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>CompanyInfoAjax</sys_name>
+        <sys_package display_value="Company Change Information" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Company Change Information">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
+        <sys_update_name>sys_script_include_bf17c235c3698314fc09bd43e4013108</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 00:48:24</sys_updated_on>
+    </sys_script_include>
+</record_update>
