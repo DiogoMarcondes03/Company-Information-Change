@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 22:26:38</sys_created_on>
+        <sys_id>2e7478edc36dcfd0fc09bd43e4013169</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1881819_compan_0_jucesp_company_change_request.x_1881819_compan_0.company_change_admin</sys_name>
+        <sys_package display_value="Company Change Information" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Company Change Information">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
+        <sys_security_acl display_value="x_1881819_compan_0_jucesp_company_change_request">de7478edc36dcfd0fc09bd43e4013150</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_2e7478edc36dcfd0fc09bd43e4013169</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 22:26:38</sys_updated_on>
+        <sys_user_role display_value="x_1881819_compan_0.company_change_admin" name="x_1881819_compan_0.company_change_admin">3683746dc36dcfd0fc09bd43e4013110</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Company Information Change">ae83346dc36dcfd0fc09bd43e40131b3</application>
+        <file_path/>
+        <instance_id>edbcabc5eb83861c3a48f459bad0cd4f</instance_id>
+        <instance_name>dev277924</instance_name>
+        <name>sys_security_acl_role_2e7478edc36dcfd0fc09bd43e4013169</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-17 22:26:38</sys_created_on><sys_id>2e7478edc36dcfd0fc09bd43e4013169</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1881819_compan_0_jucesp_company_change_request.x_1881819_compan_0.company_change_admin</sys_name><sys_package display_value="Company Change Information" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package><sys_policy/><sys_scope display_value="Company Change Information">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope><sys_security_acl display_value="x_1881819_compan_0_jucesp_company_change_request">de7478edc36dcfd0fc09bd43e4013150</sys_security_acl><sys_update_name>sys_security_acl_role_2e7478edc36dcfd0fc09bd43e4013169</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-17 22:26:38</sys_updated_on><sys_user_role display_value="x_1881819_compan_0.company_change_admin" name="x_1881819_compan_0.company_change_admin">3683746dc36dcfd0fc09bd43e4013110</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-206404891</payload_hash>
+        <record_name>x_1881819_compan_0_jucesp_company_change_request.x_1881819_compan_0.company_change_admin</record_name>
+        <reverted_from/>
+        <source>3683746dc36dcfd0fc09bd43e4013108</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 22:26:38</sys_created_on>
+        <sys_id>227478edc36dcfd0fc09bd43e40131b2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ed7b18f250000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 22:26:38</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>ae7478ed7a6dcfd06da0c3cef20f08b0</update_guid>
+        <update_guid_history>ae7478ed7a6dcfd06da0c3cef20f08b0:-206404891</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1881819_compan_0_jucesp_company_change_request.x_1881819_compan_0.company_chan">b3926086c36dc314fc09bd43e40131fe</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-19 10:25:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>0c7287869abc4284ab2daf723e6a91c4</sys_id>
+        <sys_metadata>2e7478edc36dcfd0fc09bd43e4013169</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1881819_compan_0_jucesp_company_change_request.x_1881819_compan_0.company_change_admin</sys_name>
+        <sys_package display_value="Company Information Change" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
+        <sys_parent display_value="">de7478edc36dcfd0fc09bd43e4013150</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Company Information Change">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
+        <sys_scope_delete display_value="">752a65b89b5a451898389dd681a6b590</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_2e7478edc36dcfd0fc09bd43e4013169</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_2e7478edc36dcfd0fc09bd43e4013169">227478edc36dcfd0fc09bd43e40131b2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-19 10:25:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

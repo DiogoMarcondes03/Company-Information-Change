@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="social_capital" table="x_1881819_compan_0_jucesp_company_change_request">
         <active>true</active>
         <array>false</array>
-        <attributes/>
+        <attributes>edge_encryption_enabled=true,omit_sys_original=true</attributes>
         <audit>false</audit>
         <calculation/>
         <choice>0</choice>
@@ -34,7 +34,7 @@
         <next_element/>
         <primary>false</primary>
         <read_only>false</read_only>
-        <read_only_option>display_read_only</read_only_option>
+        <read_only_option/>
         <read_roles/>
         <reference/>
         <reference_cascade_rule/>
@@ -48,11 +48,10 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-19 01:32:47</sys_created_on>
-        <sys_id>0ba8ae39c36d8314fc09bd43e40131ee</sys_id>
         <sys_name>Social Capital</sys_name>
-        <sys_package display_value="Company Change Information" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
+        <sys_package display_value="Company Information Change" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Company Change Information">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
+        <sys_scope display_value="Company Information Change">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
         <sys_update_name>sys_dictionary_x_1881819_compan_0_jucesp_company_change_request_social_capital</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-06-19 01:45:05</sys_updated_on>

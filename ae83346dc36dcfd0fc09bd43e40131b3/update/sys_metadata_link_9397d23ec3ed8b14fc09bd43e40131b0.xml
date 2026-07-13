@@ -39,9 +39,9 @@
         <sys_id>9397d23ec3ed8b14fc09bd43e40131b0</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Determine Regional Approver by UF_600</sys_name>
-        <sys_package display_value="Company Change Information" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
+        <sys_package display_value="Company Information Change" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
         <sys_policy/>
-        <sys_scope display_value="Company Change Information">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
+        <sys_scope display_value="Company Information Change">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
         <sys_update_name>sys_metadata_link_9397d23ec3ed8b14fc09bd43e40131b0</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-06-22 02:52:10</sys_updated_on>
