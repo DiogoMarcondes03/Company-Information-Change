@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="DELETE">
+        <sc_cat_item display_value="Company Change Information">3e658142c3a10714fc09bd43e4013140</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 07:17:24</sys_created_on>
+        <sys_id>ad11f27bc3e5c354fc09bd43e401314b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Company Change Information</sys_name>
+        <sys_package display_value="Company Change Information" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Company Change Information">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_ad11f27bc3e5c354fc09bd43e401314b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 07:17:24</sys_updated_on>
+    </sc_cat_item_catalog>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Company Information Change">ae83346dc36dcfd0fc09bd43e40131b3</application>
+        <file_path/>
+        <instance_id>edbcabc5eb83861c3a48f459bad0cd4f</instance_id>
+        <instance_name>dev277924</instance_name>
+        <name>sc_cat_item_catalog_ad11f27bc3e5c354fc09bd43e401314b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="Company Change Information">3e658142c3a10714fc09bd43e4013140</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-25 07:17:24</sys_created_on><sys_id>ad11f27bc3e5c354fc09bd43e401314b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.Company Change Information</sys_name><sys_package display_value="Company Change Information" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package><sys_policy/><sys_scope display_value="Company Change Information">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope><sys_update_name>sc_cat_item_catalog_ad11f27bc3e5c354fc09bd43e401314b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-25 07:17:24</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+        <payload_hash>1278252276</payload_hash>
+        <record_name>Service Catalog.Company Change Information</record_name>
+        <reverted_from/>
+        <source>6b7706cbc3ad0f14fc09bd43e40131c2</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 07:17:24</sys_created_on>
+        <sys_id>2111f27bc3e5c354fc09bd43e4013183</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19efda4011f0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 07:17:24</sys_updated_on>
+        <type>Catalog Items Catalog</type>
+        <update_guid>e911f27bf6e5c35406e610a732f66a81</update_guid>
+        <update_guid_history>e911f27bf6e5c35406e610a732f66a81:1278252276</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Service Catalog.Company Change Information">cb41fe7bc3e5c354fc09bd43e4013124</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 07:18:18</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_catalog">sc_cat_item_catalog</sys_db_object>
+        <sys_id>34a1319a4a904aac98f3fe4aa58f2f04</sys_id>
+        <sys_metadata>ad11f27bc3e5c354fc09bd43e401314b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Company Change Information</sys_name>
+        <sys_package display_value="Company Information Change" source="x_1881819_compan_0">ae83346dc36dcfd0fc09bd43e40131b3</sys_package>
+        <sys_parent display_value="Company Information Change ">3e658142c3a10714fc09bd43e4013140</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Company Information Change">ae83346dc36dcfd0fc09bd43e40131b3</sys_scope>
+        <sys_scope_delete display_value="">752a65b89b5a451898389dd681a6b590</sys_scope_delete>
+        <sys_update_name>sc_cat_item_catalog_ad11f27bc3e5c354fc09bd43e401314b</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_catalog_ad11f27bc3e5c354fc09bd43e401314b">2111f27bc3e5c354fc09bd43e4013183</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 07:18:18</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

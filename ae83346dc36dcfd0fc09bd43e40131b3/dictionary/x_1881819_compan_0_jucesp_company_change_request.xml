@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9874b4edc36dcfd0fc09bd43e40131b8" extends="task" label="Jucesp Company Change Request" max_length="40" name="x_1881819_compan_0_jucesp_company_change_request" type="collection">
+        <element attributes="edge_encryption_enabled=true,omit_sys_original=true" label="Social Capital" max_length="38" name="social_capital" type="currency"/>
+        <element label="Company Name" max_length="100" name="company_name" type="string"/>
+        <element label="Company ID" max_length="100" name="company_id" type="string_full_utf8"/>
+        <element label="Trade Name" max_length="100" name="trade_name" type="string"/>
+        <element label="Date Retrieved From Jucesp" max_length="40" name="date_retrieved_from_jucesp" type="glide_date_time"/>
+        <element label="UF" max_length="40" name="uf" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Change Reason" max_length="255" name="change_reason" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Company Name  Changed" sequence="9" value="company_name_changed"/>
+                <element inactive_on_update="false" label="Status Changed" sequence="5" value="status_changed"/>
+                <element inactive_on_update="false" label="Current Responsible Changed" sequence="8" value="current_responsible_changed"/>
+                <element inactive_on_update="false" label="City Changed" sequence="2" value="city_changed"/>
+                <element inactive_on_update="false" label="Partner Quantity Changed" sequence="4" value="partner_quantity_changed"/>
+                <element inactive_on_update="false" label="Social Capital Changed" sequence="7" value="social_capital_changed"/>
+                <element inactive_on_update="false" label="CNAE Changed" sequence="10" value="cnae_changed"/>
+                <element inactive_on_update="false" label="Address Changed" sequence="0" value="address_changed"/>
+                <element inactive_on_update="false" label="Trade Name Changed" sequence="1" value="trade_name_changed"/>
+                <element inactive_on_update="false" label="UF Changed" sequence="3" value="uf_changed"/>
+            </choice>
+        </element>
+        <element label="CNAE" max_length="100" name="cnae" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Partner Quantity" max_length="40" name="partner_quantity" type="integer"/>
+        <element label="Current Responsible" max_length="40" name="current_responsible" type="string_full_utf8"/>
+        <element label="Status" max_length="40" name="status" type="string"/>
+        <element label="City" max_length="40" name="city" type="string"/>
+        <element default="Provide details on what is being changed." label="Change Details" max_length="500" name="change_details" type="string"/>
+    </element>
+</database>
